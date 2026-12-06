@@ -10,7 +10,9 @@
   "scripts": {
     "test": "vitest run",
     "dev": "vite",
-    "build": "tsc --noEmit"
+    "build": "tsc --noEmit",
+    "clean": "rm -rf dist",
+    "test:watch": "vitest"
   },
   "keywords": [],
   "author": "",
